@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wikipédia Planétaire - Système Solaire</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">k
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-globe-americas"></i> WikipédiA Planétaire</h1>
+            <p class="tagline">Explorez les planètes de notre système solaire</p>
+            
+            <div class="search-container">
+                <div class="search-box">
+                    <input type="text" id="search-input" placeholder="Recherchez une planète (ex: Mars, Jupiter, Terre...)">
+                    <button id="search-btn"><i class="fas fa-search"></i> Rechercher</button>
+                </div>
+            </div>
+        </header>
+        
+        <div class="error-message" id="error-message">
+            <p><i class="fas fa-exclamation-triangle"></i> <span id="error-text">Une erreur est survenue lors du chargement des données.</span></p>
+        </div>
+        
+        <div class="loader" id="loader">
+            <div class="spinner"></div>
+            <p>Chargement des données planétaires...</p>
+        </div>
+        
+        <div class="no-results" id="no-results">
+            <p>Aucune planète ne correspond à votre recherche.</p>
+        </div>
+        
+        <div class="planets-grid" id="planets-grid">
+            <!-- Les cartes des planètes seront générées ici par JavaScript -->
+        </div>
+        
+        <div class="planet-details" id="planet-details">
+            <!-- Les détails des planètes seront affichés ici -->
+        </div>
+        
+        <footer>
+            <p>WikipédiA Planétaire &copy; 2023 - Données fournies par l'API NASA et sources astronomiques</p>
+            <p>Ce site est à but éducatif uniquement</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
